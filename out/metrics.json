@@ -1,0 +1,101 @@
+{
+  "data_through": "2026-10-31",
+  "window_12m": [
+    "2025-11",
+    "2026-10"
+  ],
+  "previous_12m": [
+    "2024-11",
+    "2025-10"
+  ],
+  "quietest_hour_12m": {
+    "hour": 7,
+    "mw": 15453
+  },
+  "busiest_hour_base_year": {
+    "year": 2017,
+    "hour": 15,
+    "mw": 15475
+  },
+  "night_demand_mw": {
+    "12m": 16385,
+    "previous_12m": 15137,
+    "change": 1248
+  },
+  "night_demand_change_rank": 1,
+  "night_demand_change_ranked_since": "2018-08",
+  "record_daily_low": {
+    "date": "2026-09-09",
+    "mw": 17010
+  },
+  "coal_record_hour": {
+    "datetime": "2025-06-24 13:00:00",
+    "mw": 11942
+  },
+  "data_centres": {
+    "avg_load_12m_mw": 984,
+    "avg_load_previous_12m_mw": 471,
+    "change_mw": 513,
+    "share_of_night_demand_change": 0.411,
+    "estimated_months": [
+      "2024-11",
+      "2024-12",
+      "2026-09",
+      "2026-10"
+    ],
+    "load_factor": 0.88,
+    "load_factor_by_energy_period": [
+      0.884,
+      0.874
+    ],
+    "latest_disclosure": {
+      "date": "2026-08-31",
+      "mw": 1374
+    }
+  },
+  "night_supply_mw": {
+    "12m": {
+      "coal": 9637,
+      "gas": 6115,
+      "cogen": 34,
+      "oil": 187,
+      "hydro": 410,
+      "solar": 0
+    },
+    "previous_12m": {
+      "coal": 9595,
+      "gas": 4800,
+      "cogen": 44,
+      "oil": 54,
+      "hydro": 669,
+      "solar": 0
+    },
+    "change": {
+      "coal": 43,
+      "gas": 1315,
+      "cogen": -9,
+      "oil": 133,
+      "hydro": -259,
+      "solar": 0
+    }
+  },
+  "night_coal_share_12m": 0.588,
+  "intensity_tco2_per_mwh_12m": {
+    "all_hours": {
+      "central": 0.667,
+      "low": 0.603,
+      "high": 0.742
+    },
+    "night": {
+      "central": 0.696,
+      "low": 0.63,
+      "high": 0.774
+    }
+  },
+  "dc_emissions_mtco2_per_year_at_latest_load": {
+    "central": 7.1,
+    "low": 6.4,
+    "high": 7.9
+  },
+  "coal_retiring_2029_2031_mw": 5644
+}
