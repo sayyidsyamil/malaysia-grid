@@ -1,16 +1,16 @@
 {
-  "data_through": "2026-10-31",
+  "data_through": "2026-11-30",
   "window_12m": [
-    "2025-11",
-    "2026-10"
+    "2025-12",
+    "2026-11"
   ],
   "previous_12m": [
-    "2024-11",
-    "2025-10"
+    "2024-12",
+    "2025-11"
   ],
   "quietest_hour_12m": {
     "hour": 7,
-    "mw": 15453
+    "mw": 15552
   },
   "busiest_hour_base_year": {
     "year": 2017,
@@ -18,9 +18,9 @@
     "mw": 15475
   },
   "night_demand_mw": {
-    "12m": 16385,
-    "previous_12m": 15137,
-    "change": 1248
+    "12m": 16487,
+    "previous_12m": 15210,
+    "change": 1277
   },
   "night_demand_change_rank": 1,
   "night_demand_change_ranked_since": "2018-08",
@@ -33,15 +33,15 @@
     "mw": 11942
   },
   "data_centres": {
-    "avg_load_12m_mw": 984,
-    "avg_load_previous_12m_mw": 471,
-    "change_mw": 513,
-    "share_of_night_demand_change": 0.411,
+    "avg_load_12m_mw": 1039,
+    "avg_load_previous_12m_mw": 502,
+    "change_mw": 537,
+    "share_of_night_demand_change": 0.421,
     "estimated_months": [
-      "2024-11",
       "2024-12",
       "2026-09",
-      "2026-10"
+      "2026-10",
+      "2026-11"
     ],
     "load_factor": 0.88,
     "load_factor_by_energy_period": [
@@ -55,41 +55,41 @@
   },
   "night_supply_mw": {
     "12m": {
-      "coal": 9637,
-      "gas": 6115,
+      "coal": 9734,
+      "gas": 6178,
       "cogen": 34,
-      "oil": 187,
-      "hydro": 410,
+      "oil": 154,
+      "hydro": 390,
       "solar": 0
     },
     "previous_12m": {
-      "coal": 9595,
-      "gas": 4800,
-      "cogen": 44,
-      "oil": 54,
-      "hydro": 669,
+      "coal": 9617,
+      "gas": 4812,
+      "cogen": 41,
+      "oil": 86,
+      "hydro": 675,
       "solar": 0
     },
     "change": {
-      "coal": 43,
-      "gas": 1315,
-      "cogen": -9,
-      "oil": 133,
-      "hydro": -259,
+      "coal": 117,
+      "gas": 1366,
+      "cogen": -7,
+      "oil": 68,
+      "hydro": -284,
       "solar": 0
     }
   },
-  "night_coal_share_12m": 0.588,
+  "night_coal_share_12m": 0.59,
   "intensity_tco2_per_mwh_12m": {
     "all_hours": {
       "central": 0.667,
       "low": 0.603,
-      "high": 0.742
+      "high": 0.743
     },
     "night": {
-      "central": 0.696,
-      "low": 0.63,
-      "high": 0.774
+      "central": 0.697,
+      "low": 0.631,
+      "high": 0.775
     }
   },
   "dc_emissions_mtco2_per_year_at_latest_load": {

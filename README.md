@@ -1,12 +1,12 @@
 <!-- results:start (written by src/report.py on each run; edit the template there) -->
 # Malaysia's grid no longer sleeps
 
-Peninsular Malaysia, 12 months to October 2026. Refreshed every month from Grid System Operator data.
+Peninsular Malaysia, 12 months to November 2026. Refreshed every month from Grid System Operator data.
 
-- **15.5 GW** in the quietest hour of the day (7 am). In 2017, the busiest hour averaged 15.5 GW (3 pm).
-- **+1.2 GW** overnight demand (midnight to 6 am) versus the previous 12 months, the largest 12-month rise in GSO data.
-- **41%** of that rise is data centres: their average load grew 0.5 GW (TNB figures).
-- **59%** of night power comes from coal. The extra came mainly from gas: +1.3 GW (coal +43 MW).
+- **15.6 GW** in the quietest hour of the day (7 am). In 2017, the busiest hour averaged 15.5 GW (3 pm).
+- **+1.3 GW** overnight demand (midnight to 6 am) versus the previous 12 months, the largest 12-month rise in GSO data.
+- **42%** of that rise is data centres: their average load grew 0.5 GW (TNB figures).
+- **59%** of night power comes from coal. The extra came mainly from gas: +1.4 GW (coal +0.1 GW).
 - **5.6 GW** of coal capacity retires between 2029 and 2031.
 
 ![Average demand by hour of day](out/charts/load_curve.png)
@@ -15,7 +15,7 @@ Peninsular Malaysia, 12 months to October 2026. Refreshed every month from Grid 
 
 ![Grid carbon intensity by hour of day](out/charts/hourly_intensity.png)
 
-Data through 31 Oct 2026. Data-centre load for Nov 2024, Dec 2024, Sep 2026 and Oct 2026 is estimated from the nearest TNB figures. Method, sources and caveats below.
+Data through 30 Nov 2026. Data-centre load for Dec 2024, Sep 2026, Oct 2026 and Nov 2026 is estimated from the nearest TNB figures. Method, sources and caveats below.
 <!-- results:end -->
 
 ## What this is
